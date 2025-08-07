@@ -1,0 +1,37 @@
+.conf-center{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+}
+.conf-left-img{
+    position: relative;
+    width: 400px;
+    height: 100vh;
+    background-image: url(/images/img5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.conf-back-img{
+    position: relative;
+    width: 1400px;
+    height: 100vh;
+    background-image: url(/images/back-img.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    font-size: x-large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.sts-butt {
+    width: 190px;
+    background: rgba(0, 0, 0, 0.2);
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}

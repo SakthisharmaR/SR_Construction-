@@ -1,0 +1,40 @@
+.nav-links {
+    list-style: none;
+    display: flex;
+  }
+  .nav-link {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+  }
+  .navbar-table{
+    align-items: center;
+    width: 100%;
+  }
+  .home-nav{
+    color: rgb(0, 0, 0);
+  }
+  .main-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    background: #fdfdfd;
+    gap: 700px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 15px 50px;
+    margin-top: 0;
+  }
+  .header1{
+    height: 30px;
+    width: 250px;
+    word-wrap: break-word;
+    font-size: 1.5rem;
+    position: relative;
+    gap: 8px;
+    left: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 8px;
+  }

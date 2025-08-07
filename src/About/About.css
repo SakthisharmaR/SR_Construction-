@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}.abt-center{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+}
+.top-about{
+    background-color: rgb(235, 234, 232);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+    padding-top: 50px;
+    height: 900px;
+    text-align: center;
+    justify-content: space-evenly;
+    font-size: 15px;
+    color: #333;
+}
+.top-about p{
+    padding: 15px;
+}
+.founder{
+    background-color: rgb(197, 197, 197);
+    text-align: center;
+}

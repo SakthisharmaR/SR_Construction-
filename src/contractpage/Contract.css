@@ -1,0 +1,82 @@
+.con-center{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    display: flex;
+}
+.con-left-img{
+    position: relative;
+    width: 400px;
+    height: 100vh;
+    background-image: url(/images/img5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.con-back-img{
+    position: relative;
+    width: 1400px;
+    height: 100vh;
+    background-image: url(/images/back-img.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    font-size: x-large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.line{
+    text-align: center;
+    font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.req {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.req-t {
+    background: rgba(255, 255, 255, 0.3); /* Light transparent background */
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    backdrop-filter: blur(5px); /* Blur effect for glassmorphism */
+    text-align: left;
+}
+
+.req-t td {
+    padding: 10px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.req-t input,
+.req-t textarea,
+.req-t select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background: transparent;
+    outline: none;
+}
+
+.bb {
+    width: 190px;
+    background: rgba(0, 0, 0, 0.2);
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+.form-container{
+    position: relative ;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 500px;
+    width: fit-content;
+}
